@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raghvesh Sharma - Profile Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+            display: flex;
+            gap: 30px;
+        }
+
+        .profile-left {
+            flex: 0 0 250px;
+        }
+
+        .profile-image {
+            width: 250px;
+            height: 250px;
+            border-radius: 15px;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid #2b0c3f;
+        }
+
+        .profile-name {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #1a012a;
+            margin-bottom: 10px;
+        }
+
+        .profile-right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .profile-description {
+            font-size: 1.1em;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .profile-buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: #0000ff;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #0000cc;
+        }
+
+        .btn-secondary {
+            background-color: #0000ff;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background-color: #0000cc;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="profile-left">
+            <img src="profile card.jpg" alt="Raghvesh Sharma" class="profile-image">
+            <h1 class="profile-name">Raghvesh Sharma</h1>
+        </div>
+        <div class="profile-right">
+            <p class="profile-description">
+                I'm a Computer Science student passionate about coding and problem-solving, constantly exploring new technologies like AI, Java, and Web Development. I enjoy building projects, tackling coding challenges, and learning every day to grow as a developer and creator.
+            </p>
+            <div class="profile-buttons">
+                <a href="#" class="btn btn-primary">Portfolio</a>
+                <a href="#" class="btn btn-secondary">Contact</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
